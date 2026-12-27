@@ -75,3 +75,7 @@ or one long book pasted into a document — will be slow to save and will inflat
 the app's memory footprint. It works fine for the current use case (a handful of
 articles), but moving `DocumentStore` to a JSON file in Application Support, or
 to SwiftData, is the natural next step if the library grows. See `LAUNCH.md`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
